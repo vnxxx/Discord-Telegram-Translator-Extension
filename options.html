@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cấu hình Chat Translator</title>
+    <link rel="stylesheet" href="options.css">
+  </head>
+  <body>
+    <main class="page">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Provider</p>
+          <h1>Cấu hình dịch</h1>
+        </div>
+        <span id="status" class="status">Sẵn sàng</span>
+      </header>
+
+      <section class="grid">
+        <article class="card">
+          <h2>Google public</h2>
+          <p>Dùng endpoint public của Google Translate. Không cần API key, phù hợp dùng nhanh nhưng có thể bị giới hạn nếu gửi quá nhiều.</p>
+        </article>
+
+        <article class="card">
+          <h2>LibreTranslate</h2>
+          <label class="field">
+            <span>Endpoint</span>
+            <input id="libreEndpoint" type="url" placeholder="https://libretranslate.com">
+          </label>
+          <label class="field">
+            <span>API key</span>
+            <input id="libreApiKey" type="password" placeholder="Để trống nếu endpoint không yêu cầu">
+          </label>
+        </article>
+
+        <article class="card">
+          <h2>MyMemory</h2>
+          <p>MyMemory cần chọn rõ ngôn ngữ gốc trong popup, không dùng chế độ tự nhận diện.</p>
+          <label class="field">
+            <span>Email tùy chọn</span>
+            <input id="myMemoryEmail" type="email" placeholder="name@example.com">
+          </label>
+        </article>
+      </section>
+      <footer class="settings-actions">
+        <button id="save" type="button">Lưu cấu hình provider</button>
+      </footer>
+      <footer class="copyright">© DevTDV. All rights reserved.</footer>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>

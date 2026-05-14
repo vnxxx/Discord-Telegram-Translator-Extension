@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Chat Translator</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Chat Translator</p>
+          <h1>Dịch Discord và Telegram</h1>
+        </div>
+        <span class="badge" id="saveState">Sẵn sàng</span>
+      </header>
+
+      <section class="panel manual-panel" aria-labelledby="manualTitle">
+        <div class="panel-title">
+          <h2 id="manualTitle">Dịch thủ công</h2>
+          <span class="hint">Ctrl + Enter</span>
+        </div>
+        <div class="manual-route" aria-label="Chiều dịch thủ công">
+          <span id="manualSourceLabel" class="route-pill">Tự nhận diện</span>
+          <button
+            id="swapManual"
+            class="swap-button"
+            type="button"
+            aria-label="Đảo ngôn ngữ dịch thủ công"
+            aria-pressed="false"
+            title="Đảo ngôn ngữ dịch thủ công"
+          >⇄</button>
+          <span id="manualTargetLabel" class="route-pill">Tiếng Việt</span>
+        </div>
+        <label class="field">
+          <span>Nội dung cần dịch</span>
+          <textarea id="manualText" rows="4" placeholder="Nhập hoặc dán nội dung muốn dịch..."></textarea>
+        </label>
+        <div class="manual-actions">
+          <button id="translateManual" type="button">Dịch ngay</button>
+          <button id="clearManual" type="button">Xóa</button>
+        </div>
+        <pre id="manualResult" class="manual-result" hidden></pre>
+      </section>
+
+      <section class="panel settings-panel">
+        <label class="field">
+          <span>Ngôn ngữ đích</span>
+          <select id="targetLanguage"></select>
+        </label>
+
+        <label class="field">
+          <span>Ngôn ngữ gốc</span>
+          <select id="sourceLanguage"></select>
+        </label>
+
+        <label class="field">
+          <span>Dịch vụ dịch</span>
+          <select id="provider">
+            <option value="google">Google public</option>
+            <option value="libre">LibreTranslate</option>
+            <option value="mymemory">MyMemory</option>
+          </select>
+        </label>
+      </section>
+
+      <section class="panel toggles">
+        <label class="switch">
+          <input id="autoTranslate" type="checkbox">
+          <span>Tự động dịch tin đang hiển thị và tin mới</span>
+        </label>
+        <label class="switch">
+          <input id="showOriginalOnHover" type="checkbox">
+          <span>Hover để xem bản gốc</span>
+        </label>
+      </section>
+
+      <footer class="actions">
+        <button id="refreshDiscord" type="button">Quét lại tab hiện tại</button>
+        <button id="openOptions" type="button">Cấu hình provider</button>
+      </footer>
+      <p class="copyright">© DevTDV</p>
+    </main>
+    <script src="shared-languages.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

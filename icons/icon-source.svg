@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Chat Message Translator">
+  <defs>
+    <linearGradient id="bg" x1="20" y1="8" x2="108" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17242d"/>
+      <stop offset="1" stop-color="#0d151b"/>
+    </linearGradient>
+    <linearGradient id="bubble" x1="30" y1="24" x2="98" y2="102" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#35d5c8"/>
+      <stop offset="1" stop-color="#0c8f96"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <rect x="9" y="9" width="110" height="110" rx="24" fill="none" stroke="#2ee1d2" stroke-opacity=".28" stroke-width="4"/>
+  <path d="M29 31h70a14 14 0 0 1 14 14v34a14 14 0 0 1-14 14H64l-22 18a4 4 0 0 1-6.5-3.1V93H29a14 14 0 0 1-14-14V45a14 14 0 0 1 14-14Z" fill="url(#bubble)"/>
+  <path d="M33 49h30M33 63h22M75 50h20M75 64h13" fill="none" stroke="#eafffd" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="91" cy="88" r="24" fill="#f1c84b" stroke="#0d151b" stroke-width="6"/>
+  <path d="M80 78h22M91 78v22M82 100h18" fill="none" stroke="#152029" stroke-width="7" stroke-linecap="round"/>
+</svg>
